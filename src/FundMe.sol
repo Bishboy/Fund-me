@@ -10,7 +10,7 @@ error FundMe__NotOwner();
 
 /**
  * @title A sample Funding Contract
- * @author Patrick Collins
+ * @author Emmanuel Uduak
  * @notice This contract is for creating a sample funding contract
  * @dev This implements price feeds as our library
  */
@@ -112,13 +112,11 @@ contract FundMe {
     function getAddressToAmountFunded(address fundingAddress) public view returns (uint256) {
         return s_addressToAmountFunded[fundingAddress];
     }
-
-
-
+   
     function getVersion() public view returns (uint256) {
         return s_priceFeed.version();
     }
-
+      
     function getFunder(uint256 index) public view returns (address) {
         return s_funders[index];
     }
